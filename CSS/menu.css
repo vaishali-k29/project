@@ -1,0 +1,17 @@
+.menu {
+    display:inline-block;
+    gap: 20px;
+    position: relative;
+    
+} 
+.menu img{
+    gap: 50px;
+    height: 70%;
+    width: 70%;     
+}
+a{
+    text-decoration: none;
+    color: black;
+    font-size: larger;
+    font-weight: 600;
+}

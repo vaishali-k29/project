@@ -1,0 +1,28 @@
+.menu{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 100vh;
+    flex-direction: column;
+    background-image: url(../images/bc5.jpg) ;
+    background-size: contain;
+     background-position: center; 
+    background-repeat: no-repeat; 
+    background-attachment: fixed;
+   
+}
+.menu table{
+    width: 95%;
+    height: 50%;
+
+}
+a{
+    text-decoration: none;
+    color: black;
+    font-weight: bolder;
+}
+td{
+    font-weight: bolder;
+    font-size: larger;
+}
